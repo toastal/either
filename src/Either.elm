@@ -266,7 +266,7 @@ length e =
 
 
 -- foldl and foldr requires that the return be a Monoid
--- which I can't do without typeclasses
+-- which I can’t do without typeclasses
 
 
 {-| Folds an `Either` over a function with an accumulator. If
